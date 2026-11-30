@@ -1,40 +1,39 @@
-# Build a Career and University Major Selection Advisor Web Application in Azerbaijani
+# Career Advisor AI
 
-Build a career and university major selection advisor web application in Azerbaijani.
+Azərbaycan tələbələrinə universitet ixtisası seçməkdə kömək edən veb tətbiq.
 
-## Pages
+## Layihə haqqında
 
-1. **Landing Page:** A headline, a short description, and a “Start the Test” button.
+Bir çox şagird hansı ixtisası seçəcəyini bilmir. Bu tətbiq onlara maraqlarına uyğun ixtisas tapmaqda kömək edir. Bütün mətnlər Azərbaycan dilindədir.
 
-2. **Interest Questionnaire:** 12 questions, each rated on a scale of 1–5. Display one question at a time, with a progress bar at the top. At the end, include a “Show Results” button.
+## Necə işləyir?
 
-3. **Results Page:** Display cards for the top 3 recommended university majors. Each card should include the major's name, compatibility percentage, an explanation of why it matches the student’s interests, and potential career paths.
+1. İstifadəçi "Testə başla" düyməsini basır
+2. 12 suala 1-dən 5-ə qədər qiymət verir
+3. Ən uyğun 3 ixtisas göstərilir: uyğunluq faizi, niyə uyğun olduğu və gələcək karyera yolları
+4. İstifadəçi AI çatdan əlavə suallar verə bilir (məsələn, "Bu ixtisasla hansı işlərdə işləyə bilərəm?")
 
-4. **AI Chat Panel:** Students can type questions such as “What jobs could I get if I study this major?” The AI's response should appear in the chat.
+## Texnologiyalar
 
-## Design
+- TypeScript
+- React
+- Tailwind CSS
+- Lovable
 
-Use a modern blue-green color palette, a mobile-responsive layout, and Azerbaijani for all user-facing text.
+## Hazırkı vəziyyət
 
-For now, use mock data for the results.
+Nəticələr və çat cavabları hələlik nümunə (mock) məlumatlarla işləyir. Növbəti addımlar:
 
-This project was built with [Lovable](https://lovable.dev).
+- Cavablara əsasən real hesablama
+- Çat üçün real AI modelinin qoşulması
+- Daha çox ixtisas və peşənin əlavə edilməsi
 
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/80e18a22-c9ea-5f62-8196-ffbdd9d89698).
-
-* **Ship faster:** Describe what you want to build, and Lovable will generate the code.
-* **Stay in sync:** Every change made in Lovable is committed directly to this repository.
-* **Full ownership:** You own the code. Push your changes to the `main` branch on GitHub, and they will sync back to Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You will need Node.js and npm. Install them using [nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Necə işə salmaq olar?
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+git clone https://github.com/ismayilovagulnar776-beep/career-advisor-ai.git
+cd career-advisor-ai
+npm install
 npm run dev
 ```
+
